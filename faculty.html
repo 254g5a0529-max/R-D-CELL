@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Faculty Dashboard</title>
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+<div class="header">
+  <h2>Faculty Dashboard</h2>
+  <span id="welcome"></span>
+</div>
+
+<div class="menu">
+  <button><a href="file:///C:/Users/DELL/Desktop/2222/facultypublic/facultyprofile.html">Profile</a></button>
+  <button><a href="#">Publications</a></button>
+  <button><a href="file:///C:/Users/DELL/Desktop/2222/facultypublic/logoutfac.html">Logout</a></button>
+</div>
+
+<div class="content">
+
+  <!-- Research Summary -->
+  <div class="card">
+    <h3>Research Summary</h3>
+    <p>Total Publications : <span id="total"></span></p>
+    <p>Journals : <span id="journals"></span></p>
+    <p>Conferences : <span id="conferences"></span></p>
+  </div>
+
+  <!-- Recent Publications -->
+  <div class="card">
+    <h3>Recent Publications</h3>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Title</th>
+          <th>Year</th>
+          <th>Type</th>
+          <th>Status</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="pubTable"></tbody>
+    </table>
+
+    <br>
+    <button onclick="showAddForm()">
+      <a href="file:///C:/Users/DELL/Desktop/2222/addpub/addpublication.html">Add New Publication</a></button>
+  </div>
+
+  <!-- Add Publication -->
+  <div class="card" id="addForm" style="display:none">
+    
+      <a href="file:///C:/Users/DELL/Desktop/2222/addpub/addpublication.html">Add Publication</a>
+    <input id="title" placeholder="Title"><br><br>
+    <input id="year" placeholder="Year"><br><br>
+    <select id="type">
+      <option>Journal</option>
+      <option>Conference</option>
+    </select><br><br>
+    <button onclick="addPublication()">Save</button>
+  </div>
+
+</div>
+
+<script src="dashboard.js"></script>
+</body>
+</html>

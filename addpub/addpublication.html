@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Add Publication | Faculty</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            width: 60%;
+            margin: 40px auto;
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 6px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        input[type="text"],
+        input[type="number"],
+        input[type="url"],
+        select,
+        input[type="file"] {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        .buttons {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .buttons input {
+            padding: 8px 20px;
+            margin: 0 10px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        .submit-btn {
+            background-color: #28a745;
+            color: #fff;
+        }
+
+        .cancel-btn {
+            background-color: #dc3545;
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Add Publication</h2>
+
+    <form>
+        <div class="form-group">
+            <label>Title of Paper *</label>
+            <input type="text" required>
+        </div>
+
+        <div class="form-group">
+            <label>Authors</label>
+            <input type="text">
+        </div>
+
+        <div class="form-group">
+            <label>Publication Type</label>
+            <select>
+                <option value="">-- Select --</option>
+                <option>Journal</option>
+                <option>Conference</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Journal / Conference Name</label>
+            <input type="text">
+        </div>
+
+        <div class="form-group">
+            <label>ISSN / ISBN</label>
+            <input type="text">
+        </div>
+
+        <div class="form-group">
+            <label>Indexing</label>
+            <select>
+                <option value="">-- Select --</option>
+                <option>Scopus</option>
+                <option>SCI</option>
+                <option>UGC</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Impact Factor</label>
+            <input type="text">
+        </div>
+
+        <div class="form-group">
+            <label>Year *</label>
+            <input type="number" required>
+        </div>
+
+        <div class="form-group">
+            <label>DOI / URL</label>
+            <input type="url">
+        </div>
+
+        <div class="form-group">
+            <label>Upload Proof (PDF only)</label>
+            <input type="file" accept=".pdf">
+        </div>
+
+        <div class="buttons">
+            <input type="submit" value="Submit" class="submit-btn">
+            <input type="reset" value="Cancel" class="cancel-btn">
+        </div>
+    </form>
+</div>
+
+</body>
+</html>

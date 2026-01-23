@@ -1,0 +1,44 @@
+body {
+    font-family: Arial;
+    background: #83b8dc;
+}
+
+.login-box {
+    width: 350px;
+    background: #fff;
+    margin: 100px auto;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+h2 {
+    text-align: center;
+    color: #b4d5ec;
+}
+
+label {
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0 15px;
+}
+
+.role {
+    margin-bottom: 15px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #abcadf;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #abcadf;
+}
