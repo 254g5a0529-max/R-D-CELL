@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SRIT Home</title>
+  
+  <link rel="stylesheet" href="srlo.css">
+</head>
+<body style="background-image: url('C:/Users/DELL/Desktop/R & D/public/image.jpeg'); background-size: contain; background-repeat: no-repeat; background-position: center top;">
+<section class="image">
+
+</section>
+<!-- TOP BAR -->
+
+
+<!-- HEADER -->
+<header class="header">
+    <img src="C:\Users\DELL\Desktop\R & D\public\Technology_logo.png" alt="SRIT Logo">
+  
+  <h1>SRIT College of Engineering</h1>
+   <img src="C:\Users\DELL\Desktop\R & D\public\srini.jpg" alt="SRIT Logo">
+</header>
+
+<!-- TITLE -->
+<section class="title-section">
+  <h2>Srinivasa Ramanujan Institute of Technology</h2>
+  <p>AUTONOMOUS | Ananthapuramu</p>
+</section>
+<!-- NAVIGATION -->
+<nav class="navbar">
+  <a href="#">Home</a>
+  <a href="#">About</a>
+  <a href="#">Academics</a>
+  <a href="#">Placements</a>
+  <a href="#">Contact</a>
+</nav>
+
+<!-- CONTENT -->
+<section class="content">
+  <h3 style="position: center;">Branches Offered</h3>
+<select id="Branches Offered" value="    ">
+  <option value="CSE">Computer Science & Engineering</option>
+  <option value="AI">AI & Data Science</option>
+  <option value="ECE">Electronics & Communication Engineering</option>
+  <option value="EEE">Electrical & Electronics Engineering</option>
+  <option value="MECH">Mechanical Engineering</option>
+</select>
+
+  <button onclick="openLogin()">Submit</button>
+  <script>
+function openLogin() {
+    var selectedBranch = document.getElementById("Branches Offered").value;
+    if (selectedBranch === "CSE") {
+        window.location.href = "C:/Users/DELL/Desktop/2222/login.html";
+        // or full path if needed:
+        // window.location.href = "C:/Users/DELL/Desktop/2222/login.html";
+    }
+}
+</script>
+  
+</section>
+
+<footer class="footer">
+
+
+
+  © 2026 SRIT | All Rights Reserved
+</footer>
+
+</body>
+</html>
